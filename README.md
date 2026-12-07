@@ -25,6 +25,11 @@ The pipeline predicts clinical markers and body composition directly from CT, co
 
 ## Pipeline
 
+<p align="center">
+  <img src="docs/figures/workflow.png" alt="Overall workflow: database, data preprocessing and body composition, data selection, deep learning model development and clinical validation" width="90%"><br>
+  <sub><b>Overall workflow</b>, from CT and clinical data to the ACVD score and its clinical validation.</sub>
+</p>
+
 | Step | What it does |
 |:--|:--|
 | **1. Preprocessing and body composition** | Select one axial series per abdominal CT, convert DICOM to NIfTI, and measure muscle, subcutaneous fat and visceral fat (area and attenuation) with [Comp2Comp](https://github.com/StanfordMIMI/Comp2Comp). |
