@@ -1,7 +1,6 @@
 
 # os.environ["CUDA_DEVICE_ORDER"]="PCI_BUS_ID"
 os.environ["CUDA_VISIBLE_DEVICES"] = "1"
-os.environ["WANDB_API_KEY"]="52e737ea9746c53a8c265d89a437a79eece3001d"
 import torch
 import numpy as np
 import pandas as pd
