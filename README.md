@@ -95,7 +95,13 @@ File paths use placeholders that you need to point to your own data:
 | `<RAW_DICOM_ROOT>` | Raw DICOM storage |
 | `<EXTERNAL_DB_ROOT>`, `<EXTERNAL_FUNDOSCOPY_COHORT>` | Clinical cohort tables |
 
-`01_preprocessing/download_recomia_segmentations.ipynb` reads Recomia credentials from the `RECOMIA_EMAIL` and `RECOMIA_PASSWORD` environment variables.
+Credentials are read from environment variables, never stored in the code:
+
+| Variable | Used by |
+|:--|:--|
+| `RECOMIA_EMAIL`, `RECOMIA_PASSWORD` | `01_preprocessing/download_recomia_segmentations.ipynb` |
+| `WANDB_API_KEY` | Training scripts that log to Weights & Biases (or run `wandb login`) |
+| `HF_TOKEN` | `03_survival_models/deephit/competing_risk/reshuffle_data.ipynb` |
 
 ## Data Availability
 
