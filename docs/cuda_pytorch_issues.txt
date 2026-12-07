@@ -1,0 +1,34 @@
+hso current cuda version is 12.2
+but when i installed pytorch it couldnt recognize cuda and therefor didnt work with gpus
+
+i tried following command multiple times:
+conda install pytorch torchvision torchaudio cudatoolkit=12.2 -c pytorch
+
+but it didnt work but this solved the problem:
+pip uninstall torch torchvision
+pip cache purge
+pip install torch==2.0.1+cu118 torchvision -f https://download.pytorch.org/whl/torch_stable.html
+
+
+also restart the docker lol
+
+
+
+
+
+
+
+
+8th january 2024: happened again, my model was very slow and was not getting any output.
+
+I did restart my docker several times but problem remained same. turned out my torch was not picking up the cuda. i think i messed up the environment by installing deep surv library which was very old. lol
+so not i am trying the above again
+
+i did these :
+
+pip uninstall torch torchvision
+pip cache purge
+pip install torch==2.0.1+cu118 torchvision -f https://download.pytorch.org/whl/torch_stable.html
+and restart the server again
+
+and it worked

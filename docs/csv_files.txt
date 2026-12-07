@@ -1,0 +1,11 @@
+## About CSV files:
+
+### Inputs
+
+- Main file: "<EXTERNAL_FUNDOSCOPY_COHORT>.csv"
+- Cleaned data, to use for training and val : '../finalcsv.csv'. This csv contains all the data including train and test.
+- This is the CSV just for validation. it is derived from finalcsv.csv. Basically patients with study dates after 2012-12-31 for_cox.csv
+- These two csv files are for cvd outcomes data: "<PROJECT_ROOT>/CT/fastai/key_to_stdy_age_pred.csv" and '../incidencedata/cvd_outcomes.csv'
+- This csv is for training: for_train.csv
+- This csv is the inference from AI model: CT/fastai/test_inference.csv
+### The output file is for_cox.csv which contains the event and time data

@@ -1,0 +1,67 @@
+while i was trying to install the python package, 
+comp2comp, the install.sh file was giving error that anaconda is not found. this is because it was looking for "anaconda" keyword and not "conda" keyword. 
+
+when u run command : where conda, it shows u the path where anaconda is 
+
+
+
+
+
+Detection of Anaconda/Miniconda: The script checks for the presence of the keywords "anaconda" or "miniconda" in your PATH to determine if Anaconda/Miniconda is installed. However, based on the output of which conda, it seems your conda binary is located in /opt/conda/condabin/conda, which doesn't contain the keywords "anaconda" or "miniconda". This is why the script thinks Anaconda/Miniconda is not installed.
+
+
+
+
+
+so i just edited the .sh file with this command:
+
+if which conda > /dev/null 2>&1; then
+    hasAnaconda=1
+    echo "Conda found in path"
+fi
+
+
+instead of this command:
+
+if echo $PATH | grep -q $ANACONDA_KEYWORD; then
+    hasAnaconda=1
+    echo "Conda found in path"
+fi
+
+if echo $PATH | grep -q $MINICONDA_KEYWORD; then
+    hasAnaconda=1
+    echo "Miniconda found in path"
+fi
+
+
+today 25th october, there is this error when i run the comp2comp library:
+ModuleNotFoundError: No module named 'totalsegmentatorv2'
+now i did try to install !pip install TotalSegmentator
+but its not working
+then i tried to manually remove v2 from totalsegmentor and it works now
+at this path: snu/azka/CT/Comp2Comp/comp2comp/spine
+
+soooo i did found there are two githubs, one for totalsegmentator and one for totalsegmentatorv2 but whne i install even if i use !pip install TotalSegmentator==2.0.5 it doesnt find the totalsegmentatorv2 when i run the command "spine_muscle...." 
+
+
+okay so after alot of khuari here are the solutions:
+
+>> adding these lines:
+
+env = os.environ.copy()
+
+env["PYTHONPATH"] = "/opt/conda/lib/python3.9/site-packages:" + env.get("PYTHONPATH", "")
+
+after this now there were some conflicts going on with numpy and then matplotlob
+
+both were solved by doing this:
+
+# !pip uninstall matplotlib -y
+!conda install matplotlib -y
+
+because they all should be installed from conda
+
+
+.
+at the end, i did make a new environment and i made a small mistake of not changing the environment choice while running through python script.
+after chaning that and reinstalling thru c2c ki own github i finally found it.

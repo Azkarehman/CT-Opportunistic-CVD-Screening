@@ -1,0 +1,5 @@
+all of the files in this folder are taken from this path: snu/azka/CT
+
+so if something doesnt work, try changing the paths
+
+

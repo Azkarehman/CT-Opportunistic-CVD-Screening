@@ -1,0 +1,11 @@
+About my work:
+
+final deep learning model: <PROJECT_ROOT>/CT/fastai/deepsurv/ds5.py
+Cox Validation folder contains composite score python notebook and its copy 1. These two files are important.
+
+remaining folders:
+inside fastai, there is work (just prediction of regression tasks and then explanable AI algorithms which are important)
+
+
+Comp2Comp has processed data annotated and annotated_val
+
