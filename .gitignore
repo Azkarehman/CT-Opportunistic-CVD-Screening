@@ -1,0 +1,37 @@
+# data
+*.csv
+*.xlsx
+*.xls
+*.feather
+*.pdf
+*.npy
+*.pkl
+
+# model weights / checkpoints
+*.pth
+*.pt
+*.gz
+*.ckpt
+
+# logs / experiment tracking
+wandb/
+*.log
+
+# jupyter / python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# imaging data
+*.dcm
+*.nii
+*.h5
+*.zip
+data/
+Images/
+Segmentations/
+
+# OS
+.DS_Store

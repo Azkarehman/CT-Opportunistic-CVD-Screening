@@ -1,0 +1,36 @@
+# Core
+torch
+torchvision
+fastai
+timm
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python
+matplotlib
+seaborn
+tqdm
+joblib
+h5py
+
+# Medical imaging
+pydicom
+nibabel
+
+# Survival analysis
+lifelines
+scikit-survival
+
+# Experiment tracking
+wandb
+
+# Data download / misc (used by a few notebooks)
+requests
+beautifulsoup4
+selenium
+munch
+einops
+gdown
+missingno
